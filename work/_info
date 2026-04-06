@@ -1,0 +1,130 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dF:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4
+valu_32
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1775396186
+!i10b 1
+!s100 ehj;23m4zEZI6W6Z1oZ>J1
+I@3JFhJHWUl@:d@JKKI?7;3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+!s105 alu_32_sv_unit
+S1
+R0
+Z4 w1775341730
+8F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/alu_32.sv
+FF:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/alu_32.sv
+L0 9
+Z5 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z6 !s108 1775396186.000000
+!s107 F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/alu_32.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/alu_32.sv|
+!i113 1
+Z7 o-work work -sv
+Z8 tCvgOpt 0
+vmultiplier_control
+R1
+R2
+!i10b 1
+!s100 kd?97V2A5dL9YI3eRHK2B2
+IJJ5jJhS`L_G>:J3bMjI4^1
+R3
+!s105 multiplier_control_sv_unit
+S1
+R0
+w1775347742
+8F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_control.sv
+FF:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_control.sv
+L0 25
+R5
+r1
+!s85 0
+31
+R6
+!s107 F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_control.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_control.sv|
+!i113 1
+R7
+R8
+vmultiplier_datapath
+R1
+R2
+!i10b 1
+!s100 H8TLYoPS8F^QX9R3_Sc3Z2
+IdcEmDd:mn:j2naN8:_OKY1
+R3
+!s105 multiplier_datapath_sv_unit
+S1
+R0
+R4
+8F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_datapath.sv
+FF:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_datapath.sv
+L0 27
+R5
+r1
+!s85 0
+31
+R6
+!s107 F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_datapath.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_datapath.sv|
+!i113 1
+R7
+R8
+vmultiplier_tb
+R1
+!s110 1775396187
+!i10b 1
+!s100 FC2;5[@h:?[_f2MUJ6NLD1
+IdziLFYnhREoffmY;<LkG>0
+R3
+!s105 multiplier_tb_sv_unit
+S1
+R0
+R4
+8F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_tb.sv
+FF:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_tb.sv
+L0 6
+R5
+r1
+!s85 0
+31
+!s108 1775396187.000000
+!s107 F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_tb.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_tb.sv|
+!i113 1
+R7
+R8
+vmultiplier_top
+R1
+R2
+!i10b 1
+!s100 e@C?UDd`lMZA2HnVC2mce2
+I4f7[5lbdg=N05d=^YJ[>Y2
+R3
+!s105 multiplier_top_sv_unit
+S1
+R0
+R4
+8F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_top.sv
+FF:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_top.sv
+L0 12
+R5
+r1
+!s85 0
+31
+R6
+!s107 F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_top.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|F:/Meus Arquivos/Documents/Codigos/LOAC/Atividade 4/multiplier_top.sv|
+!i113 1
+R7
+R8
